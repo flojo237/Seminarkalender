@@ -1,0 +1,15 @@
+{
+  "stand": "2026-12-20",
+  "quelle": "Anwaltsakademie (awak.at), Seminardetailseiten",
+  "seminare": [
+    { "id": "20270203-4", "titel": "Strafverteidigung in der Praxis – Worauf es für VerteidigerInnen im Strafrecht wirklich ankommt", "veranstalter": "AWAK", "datum": "2027-02-03", "bis": null, "ort": "Salzburg, The Passenger Hotel", "halbtage": 2, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20270203-4/" },
+    { "id": "20270302A-8", "titel": "Intensives (Zivil)Prozesstraining für künftige RechtsanwältInnen", "veranstalter": "AWAK", "datum": "2027-03-02", "bis": "2027-03-03", "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 4, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20270302A-8/" },
+    { "id": "20270415B-8", "titel": "Der Faktor Mensch – Wie Soft Skills Ihre Kanzleipraxis verändern", "veranstalter": "AWAK", "datum": "2027-04-15", "bis": null, "ort": "Wien (Ort folgt)", "halbtage": 2, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20270415B-8/", "hinweis": "Soft-Skills: höchstens 6 Halbtage anrechenbar" },
+    { "id": "20270429-8", "titel": "Einführung in das Grundbuchsrecht für Kanzleipersonal & RechtsanwaltsanwärterInnen", "veranstalter": "AWAK", "datum": "2027-04-29", "bis": null, "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 1, "ausbildung": false, "link": "https://www.awak.at/seminare/detail/20270429-8/" },
+    { "id": "20270616-8", "titel": "Aktuelle Rechtsprechung des OGH in Strafsachen", "veranstalter": "AWAK", "datum": "2027-06-16", "bis": null, "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 1, "ausbildung": false, "link": "https://www.awak.at/seminare/detail/20270616-8/" },
+    { "id": "20270810-8", "titel": "Allgemeines Verwaltungsrecht für RechtsanwaltsanwärterInnen", "veranstalter": "AWAK", "datum": "2027-08-10", "bis": "2027-08-13", "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 8, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20270810-8/" },
+    { "id": "20271021-6", "titel": "KI als juristisches Handwerkszeug: Der Praxis-Crashkurs für RAA", "veranstalter": "AWAK", "datum": "2027-10-21", "bis": null, "ort": "Innsbruck (Ort folgt)", "halbtage": 1, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20271021-6/" },
+    { "id": "20271021-8", "titel": "KI im Kanzleialltag – Effizienz steigern, sicher anwenden", "veranstalter": "AWAK", "datum": "2027-10-21", "bis": null, "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 1, "ausbildung": true, "link": "https://www.awak.at/seminare/detail/20271021-8/" },
+    { "id": "20271110-8", "titel": "Die Praxis des Bauträgervertragsgesetzes", "veranstalter": "AWAK", "datum": "2027-11-10", "bis": null, "ort": "Wien, AWAK LeopoldQuartier", "halbtage": 1, "ausbildung": false, "link": "https://www.awak.at/seminare/detail/20271110-8/" }
+  ]
+}
