@@ -14,7 +14,10 @@
   "quelle": "…",
   "seminare": [
     { "id": "Seminarnummer", "titel": "…", "veranstalter": "AWAK", "datum": "JJJJ-MM-TT", "bis": "JJJJ-MM-TT oder null",
-      "ort": "…", "halbtage": 1, "ausbildung": true, "link": "https://…", "hinweis": "optional" }
+      "ort": "…", "halbtage": 1, "ausbildung": true, "link": "https://…", "hinweis": "optional",
+      "preis": 330, "preisInfo": "exkl. 20 % USt., Präsenz" }
   ]
 }
 ```
+
+`preis` ist der Seminarbeitrag in Euro ohne USt. laut Veranstalterseite, `null` wenn er nicht abrufbar war.
